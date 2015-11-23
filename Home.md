@@ -4,4 +4,4 @@ The project is under development, and i will be posting news about this netent d
 
 For more information about this casino online project, please visit [SverigeCasinon.nu](http://www.sverigecasinon.nu)
 
-More info about Netent - Visit [NetEntCasinos.com](http://www.netentcasinos.com)
+More info about Netent - Visit [NetEntCasinos.com](http://www.netentcasinos.com/se)
